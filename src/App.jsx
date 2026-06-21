@@ -618,5 +618,4 @@ export default function App() {
         ingredients={ingredients} 
       />
     </div>
-  );
-}
+  );}
